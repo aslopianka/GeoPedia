@@ -1,0 +1,14 @@
+🌍 GeoPedia: How to Play
+Goal: Identify the hidden country from a random hint in 3 attempts.
+
+🎮 Gameplay & Scoring 
+Attempt 1: Get a random hint and guess.
+Success: +10 Points
+
+Attempt 2: Get a new hint.
+Success: +5 Points
+
+Attempt 3: Get another hint.
+Success: +1 Point
+
+Failure: If all guesses are wrong: -1 Point
