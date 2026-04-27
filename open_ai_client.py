@@ -32,6 +32,7 @@ def transform_summary(summary, country):
                 Rules:
                 - ONLY the summary text, do not mention Guess the country in the text.
                 - Do NOT mention the country’s name.
+                - Do NOT editorialize the summary - provide only the facts.
                 - Do NOT mention the name of country: {country}.
                 - Do NOT include obvious identifiers such as capital city, neighbours, major landmarks, or uniquely identifying phrases.
                 - Preserve general, non-obvious descriptive information.

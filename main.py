@@ -40,7 +40,7 @@ def start_game():
         hints = country_information.get_random_hints(country)
         is_correct = False
 
-        print(country_name)
+        #print(country_name)
         print(color_text(f"\nRound {i} started!", 'INPUT'))
         print(f"\nHere's your first clue: ")
         print(color_text(f"{hints[guess_count]}", "INPUT"))
